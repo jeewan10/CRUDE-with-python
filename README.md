@@ -12,3 +12,8 @@ In this project I have worked on CRUDE using python and SQLIT
 
 [go to google](google.com) to learn more about CRUD operations
 
+[go to obsedian](https://obsidian.md/) The free and flexible app for your private thoughts.
+
+##Read Operation
+- Create a function for Selecting all data
+
